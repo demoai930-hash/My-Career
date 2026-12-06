@@ -1,0 +1,6 @@
+{
+  "name": "Career Margdarshak AI",
+  "description": "Your Future. Your Career. Your Roadmap. A multilingual career guidance platform for Indian students after Class 10 and Class 12, developed and founded by Somesh Agnihotri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

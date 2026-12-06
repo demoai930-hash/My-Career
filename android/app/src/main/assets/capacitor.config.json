@@ -1,0 +1,12 @@
+{
+	"appId": "com.careermargdarshak.ai",
+	"appName": "Career Margdarshak AI",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"backgroundColor": "#1D4ED8",
+		"allowMixedContent": false
+	}
+}
